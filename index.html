@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hair by Edina | Urbandale, Iowa</title>
   <meta name="description" content="A one-chair hair studio in Urbandale, Iowa. Twenty-six years of cuts, color, and care — by appointment only. Call or text (515) 556-3080." />
@@ -60,22 +61,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <!-- Security headers (client-side) -->
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" />
 
   <!-- Google Search Console verification — uncomment after setup -->
   <!-- <meta name="google-site-verification" content="REPLACE_WITH_YOUR_VERIFICATION_CODE" /> -->
 
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-34TW3LRWJ2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-34TW3LRWJ2', { anonymize_ip: true });
-  </script>
+  <script src="assets/analytics.js"></script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -852,27 +845,11 @@
 
     <div class="footer-bottom">
       <span>© 2026 Hair by Edina. All rights reserved.</span>
-      <span>Site by <a href="https://bosatek.com" target="_blank" rel="noopener">BosaTek</a></span>
+      <span><a href="privacy.html">Privacy</a> &nbsp;·&nbsp; Site by <a href="https://bosatek.com" target="_blank" rel="noopener">BosaTek</a></span>
     </div>
   </footer>
 
-  <script>
-    // Nav scroll state
-    const nav = document.getElementById('nav');
-    let ticking = false;
-    function onScroll() {
-      if (!ticking) {
-        window.requestAnimationFrame(() => {
-          if (window.scrollY > 40) nav.classList.add('scrolled');
-          else nav.classList.remove('scrolled');
-          ticking = false;
-        });
-        ticking = true;
-      }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  </script>
+  <script src="assets/main.js"></script>
 
 </body>
 </html>
