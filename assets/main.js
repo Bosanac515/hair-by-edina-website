@@ -1,3 +1,4 @@
+document.getElementById('yr').textContent = new Date().getFullYear();
     // Nav scroll state
     const nav = document.getElementById('nav');
     let ticking = false;
